@@ -1,15 +1,15 @@
 import type { Options } from 'jscodeshift';
-import { runInlineTest } from 'jscodeshift/src/testUtils';
-import { describe, it } from 'vitest';
+import { applyTransform } from 'jscodeshift/src/testUtils';
+import { describe, expect, it, vi } from 'vitest';
 import * as transform from './ts-satisfies';
 
-function transformTest(
-  input: string,
-  expectedOutput: string,
-  options: Options = {},
-) {
-  runInlineTest(transform, options, { source: input }, expectedOutput);
-}
+const transformTest = vi.defineHelper(
+  (input: string, expectedOutput: string, options: Options = {}) => {
+    expect(applyTransform(transform, options, { source: input })).toBe(
+      expectedOutput.trim(),
+    );
+  },
+);
 
 describe('ts-satisfies', () => {
   it('handles simple types', () => {
