@@ -36,7 +36,7 @@
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
     "@vitest/ui": "^5.1.2",
-    "lefthook": "^1.7.16",
+    "lefthook": "^2.3.3",
     "semantic-release": "^26.0.2",
     "typescript": "^5.1.6",
     "vite": "^8.4.4",
