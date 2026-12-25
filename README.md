@@ -1,5 +1,8 @@
 # jscodeshift-ts-satisfies
 
+> [!IMPORTANT]
+> This package has moved to [manbearwiz/codemods](https://github.com/manbearwiz/codemods/tree/main/packages/jscodeshift-ts-satisfies). The npm package name and usage are unchanged. Please open issues and pull requests there.
+
 [![npm](https://img.shields.io/npm/v/jscodeshift-ts-satisfies?style=flat-square)](https://www.npmjs.com/package/jscodeshift-ts-satisfies?activeTab=versions)
 [![NPM](https://img.shields.io/npm/l/jscodeshift-ts-satisfies?style=flat-square)](https://raw.githubusercontent.com/manbearwiz/jscodeshift-ts-satisfies/master/LICENSE)
 [![npm](https://img.shields.io/npm/dt/jscodeshift-ts-satisfies?style=flat-square)](https://www.npmjs.com/package/jscodeshift-ts-satisfies)
